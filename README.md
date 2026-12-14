@@ -2,7 +2,7 @@
 
 This repository contains the code and the exact run configurations for the paper
 
-> A. Gouasmi, C. He, and D. Capatina, *Neural Geometry Optimization for Ill-Posed Bernoulli Problems*.
+>  C. He, A. Gouasmi, and D. Capatina, *Neural Geometry Optimization for Ill-Posed Bernoulli Problems*.
 
 The method reconstructs an unknown cavity inside a known domain from Cauchy data (Dirichlet and Neumann) on the fixed outer boundary. It uses separate neural networks for the state, the adjoint, and a displacement mapping that deforms a reference domain, and updates the geometry with a hybrid loss that combines PDE residuals, mapping regularization, and an auxiliary loss reproducing the analytical shape derivative.
 
